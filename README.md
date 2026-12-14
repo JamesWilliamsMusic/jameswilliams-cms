@@ -1,6 +1,6 @@
 # James Williams CMS
 
-Headless CMS powering the James Williams Music website. Built on [Webiny](https://www.webiny.com/) 6.3.0, deployed to AWS.
+Headless CMS powering the James Williams Music website. Built on [Webiny](https://www.webiny.com/) 6.5.4, deployed to AWS.
 
 ## Content Models
 
