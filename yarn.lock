@@ -7784,12 +7784,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-dom@npm:18.3.7":
-  version: 18.3.7
-  resolution: "@types/react-dom@npm:18.3.7"
+"@types/react-dom@npm:19.3.0":
+  version: 19.3.0
+  resolution: "@types/react-dom@npm:19.3.0"
   peerDependencies:
-    "@types/react": ^18.0.0
-  checksum: 10c1/2bd613cc3f5bb0a0b28ebf00ad1fb3593184fcc8688d5b4029c58ac5f6e2c4d84812678ad8d823131cca9ffc88875e2f2207de42d0eee23fdbaaecb0897f935f
+    "@types/react": ^19.3.0
+  checksum: 10c1/6b9aa671775289e117b242ba38fdb29846b8cf6f78d1b0273cedb4a0be632118c8bce781620e1c846f07dacb635760bf94826323e887b209f99a7245053f0f1f
   languageName: node
   linkType: hard
 
@@ -16226,6 +16226,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-dom@npm:19.3.1":
+  version: 19.3.1
+  resolution: "react-dom@npm:19.3.1"
+  dependencies:
+    scheduler: "npm:^0.28.0"
+  peerDependencies:
+    react: ^19.3.1
+  checksum: 10c1/9ce607700f65150bf89f493357c019025f5ad47ca67d9f54944006499efb6b040fca2eac56cba06d7a68fba185bf782901ad9b7a31b57726d3569824ff8605c2
+  languageName: node
+  linkType: hard
+
 "react-fast-compare@npm:^3.1.1":
   version: 3.2.2
   resolution: "react-fast-compare@npm:3.2.2"
@@ -16667,12 +16678,12 @@ __metadata:
   dependencies:
     "@types/node": "npm:^24.12.2"
     "@types/react": "npm:18.3.28"
-    "@types/react-dom": "npm:18.3.7"
+    "@types/react-dom": "npm:19.3.0"
     "@webiny/cli": "npm:6.5.4"
     "@webiny/cognito": "npm:6.5.4"
     "@webiny/mcp": "npm:6.5.4"
     react: "npm:18.3.1"
-    react-dom: "npm:18.3.1"
+    react-dom: "npm:19.3.1"
     typescript: "npm:6.0.3"
     webiny: "npm:6.5.4"
   languageName: unknown
@@ -17087,6 +17098,13 @@ __metadata:
   dependencies:
     loose-envify: "npm:^1.1.0"
   checksum: 10c1/afb2a2463800e4a66a6eef70c9a683a0827c61dc0c4185748b9ab1db195e5ea0b798be0c91abda39e200ee231194ba99e83e93f35a1734be8d9de1f05e2a3b69
+  languageName: node
+  linkType: hard
+
+"scheduler@npm:^0.28.0":
+  version: 0.28.0
+  resolution: "scheduler@npm:0.28.0"
+  checksum: 10c1/7105e4932e0378de4f64b91c839bcb44e442081c2ee411ce0b081601a0db5cb70a665f297d3fc6fb081d4ef985ab21e4b73c1d4bbe793ae01ed9649c023fc98c
   languageName: node
   linkType: hard
 
