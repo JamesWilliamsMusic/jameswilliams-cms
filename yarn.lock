@@ -7752,21 +7752,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:>=10.0.0":
+"@types/node@npm:>=10.0.0, @types/node@npm:^26.6.12":
   version: 26.6.12
   resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
   checksum: 10c1/18f3faa5ee2dc4da7052830808e6d87189004252594743ac31e20ef3080fbef309e3e2ed5150433c22eec9bc8670a1d7e8341640b2b411599ded7ac160c0d9f4
-  languageName: node
-  linkType: hard
-
-"@types/node@npm:^24.12.2":
-  version: 24.12.4
-  resolution: "@types/node@npm:24.12.4"
-  dependencies:
-    undici-types: "npm:~7.16.0"
-  checksum: 10c1/da66911905037de4a6766338190be101de41b55da2f44bec9e391ad017413519ba0677cef431b23c67ab2edf01e0e066ce275b7549f481aa8421a79a41c082ac
   languageName: node
   linkType: hard
 
@@ -16665,7 +16656,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "root-workspace-0b6124@workspace:."
   dependencies:
-    "@types/node": "npm:^24.12.2"
+    "@types/node": "npm:^26.6.12"
     "@types/react": "npm:18.3.28"
     "@types/react-dom": "npm:18.3.7"
     "@webiny/cli": "npm:6.5.4"
@@ -18399,13 +18390,6 @@ __metadata:
   bin:
     ulid: bin/cli.js
   checksum: 10c1/b177c95b861b5890ab0cd465feeffaf6b193bae2ee1d2534c7c7e69b3a7196d0536bb4f407bc58d7b7b20b3dbf16967b0a233f68ce4d5885d466cd0962931215
-  languageName: node
-  linkType: hard
-
-"undici-types@npm:~7.16.0":
-  version: 7.16.0
-  resolution: "undici-types@npm:7.16.0"
-  checksum: 10c1/5187d3115325fc830044733ec52b7642c56210c72e6c1dbca7d8caf655b90e8d3447497da505e47972007e591fcfb73323761bb9be25c013b2410c9fb166149f
   languageName: node
   linkType: hard
 
