@@ -5,13 +5,13 @@
 		"@webiny/cognito": "6.5.4",
 		"@webiny/mcp": "6.5.4",
 		"react": "18.3.1",
-		"react-dom": "18.3.1",
+		"react-dom": "19.3.1",
 		"webiny": "6.5.4"
 	},
 	"devDependencies": {
 		"@types/node": "^24.12.2",
 		"@types/react": "18.3.28",
-		"@types/react-dom": "18.3.7",
+		"@types/react-dom": "19.3.0",
 		"typescript": "6.0.3"
 	},
 	"engines": {
