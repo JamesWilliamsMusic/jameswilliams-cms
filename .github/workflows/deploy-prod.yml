@@ -40,7 +40,17 @@ jobs:
         with:
           role-to-assume: arn:aws:iam::986995923840:role/prod-github-actions-webiny-deploy
           aws-region: ap-southeast-2
+      - name: Verify production checkpoints
+        run: |
+          for app in core api admin; do
+            aws s3api get-object --bucket jameswilliams-cms-pulumi-state \
+              --key "actions-prod-v1/apps/$app/.pulumi/stacks/$app/prod.json" \
+              "$RUNNER_TEMP/$app.json" >/dev/null
+            jq -e --arg app "$app" '.checkpoint.stack == ("organization/" + $app + "/prod") and (.checkpoint.latest.resources | length > 1)' "$RUNNER_TEMP/$app.json" >/dev/null
+            rm "$RUNNER_TEMP/$app.json"
+          done
       - name: Deploy production CMS
         env:
           WEBINY_ENCRYPTION_PASSPHRASE: ${{ secrets.WEBINY_ENCRYPTION_PASSPHRASE }}
+          WEBINY_CLI_PULUMI_BACKEND: s3://jameswilliams-cms-pulumi-state/actions-prod-v1
         run: yarn webiny deploy --env=prod
