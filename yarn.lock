@@ -16673,7 +16673,7 @@ __metadata:
     "@webiny/mcp": "npm:6.5.4"
     react: "npm:18.3.1"
     react-dom: "npm:18.3.1"
-    typescript: "npm:6.0.3"
+    typescript: "npm:7.0.2"
     webiny: "npm:6.5.4"
   languageName: unknown
   linkType: soft
@@ -18231,16 +18231,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:6.0.3":
-  version: 6.0.3
-  resolution: "typescript@npm:6.0.3"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c1/fb53d685465bbed4960ecfaca27fb21eec15e4910253f13a10544e597ff477a02c930ddcb59723e988e760dc04e54751652bb66d490e5595ac55a201ba768dde
-  languageName: node
-  linkType: hard
-
 "typescript@npm:7.0.2":
   version: 7.0.2
   resolution: "typescript@npm:7.0.2"
@@ -18309,16 +18299,6 @@ __metadata:
   bin:
     tsc: bin/tsc
   checksum: 10c1/2598e3d958faac8c2d3b2ae370a60c3879dcfd439cf1195cc33eeee2191529114f0e2f08b3b5633b47aedeefc4bda07e8a6242d4dff04fba03bdc5c7b6db2fce
-  languageName: node
-  linkType: hard
-
-"typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>":
-  version: 6.0.3
-  resolution: "typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c1/47a911f18bb217c3a7832ab5bbd8fda43539cf5258f99be0f68ec0432d169b3eae824c34b605f9a2bfcaf794f4eb9089b046ca1edbc3b8c33a4b4e93f0ce3dd4
   languageName: node
   linkType: hard
 
