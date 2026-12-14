@@ -35,6 +35,10 @@ jobs:
           node-version: '24'
       - run: corepack enable
       - run: yarn install --immutable
+        env:
+          YARN_TASK_POOL_CONCURRENCY: '1'
+          YARN_NETWORK_CONCURRENCY: '4'
+          NODE_OPTIONS: --max-old-space-size=6144
       - run: yarn tsc --noEmit
       - uses: aws-actions/configure-aws-credentials@v5
         with:
