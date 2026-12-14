@@ -7793,16 +7793,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:18.3.28":
-  version: 18.3.28
-  resolution: "@types/react@npm:18.3.28"
-  dependencies:
-    "@types/prop-types": "npm:*"
-    csstype: "npm:^3.2.2"
-  checksum: 10c1/4ad81d2e538987969c305209a7eff4b37fb20a76f4dba8ab721363d6974a36b61e61d5a4f009699fb4b18f50ad6292f2dd117006573d5e2400fd266b745bfef3
-  languageName: node
-  linkType: hard
-
 "@types/react@npm:18.3.32":
   version: 18.3.32
   resolution: "@types/react@npm:18.3.32"
@@ -7810,6 +7800,15 @@ __metadata:
     "@types/prop-types": "npm:*"
     csstype: "npm:^3.2.2"
   checksum: 10c1/a211258afab382c2309781132508a7d3a29defe4e08bffbd581c4940098831060e9239c9b07b765adaf6c62b8072d7f9bb6d7c4de419bd5ed5ecae3eec4b9c87
+  languageName: node
+  linkType: hard
+
+"@types/react@npm:19.3.3":
+  version: 19.3.3
+  resolution: "@types/react@npm:19.3.3"
+  dependencies:
+    csstype: "npm:^3.2.2"
+  checksum: 10c1/9ebb601839178b0145d15b0c45887d592d6132a0605cd2fb27628f1eea56296ecd8aa393a238bfd6d84ab293a83251d71c1f027bf38414a651474b09f4160ba9
   languageName: node
   linkType: hard
 
@@ -16406,6 +16405,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react@npm:19.3.1":
+  version: 19.3.1
+  resolution: "react@npm:19.3.1"
+  checksum: 10c1/b25c267d736a17eefa994714a54706d01a8f01b9528e68a92c847ded153f83b3df60cf3a5b0196c72d40f6ab30e273d281d82618a2cb80c26616eb9e640f9cac
+  languageName: node
+  linkType: hard
+
 "reactcss@npm:^1.2.0":
   version: 1.2.3
   resolution: "reactcss@npm:1.2.3"
@@ -16666,12 +16672,12 @@ __metadata:
   resolution: "root-workspace-0b6124@workspace:."
   dependencies:
     "@types/node": "npm:^24.12.2"
-    "@types/react": "npm:18.3.28"
+    "@types/react": "npm:19.3.3"
     "@types/react-dom": "npm:18.3.7"
     "@webiny/cli": "npm:6.5.4"
     "@webiny/cognito": "npm:6.5.4"
     "@webiny/mcp": "npm:6.5.4"
-    react: "npm:18.3.1"
+    react: "npm:19.3.1"
     react-dom: "npm:18.3.1"
     typescript: "npm:6.0.3"
     webiny: "npm:6.5.4"
